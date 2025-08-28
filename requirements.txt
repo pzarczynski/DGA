@@ -1,0 +1,6 @@
+chex
+flax
+jax
+matplotlib
+optax
+seaborn
